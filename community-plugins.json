@@ -48956,5 +48956,12 @@
     "author": "zemengzhou",
     "description": "Minimalist Linear-style floating horizontal dash stepper with KaTeX formula preview and pinned top navigation. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "leaninglearner/obsidian-charter-pipeline"
+  },
+  {
+    "id": "note-schemas",
+    "name": "Note Schemas",
+    "author": "Aguila1989",
+    "description": "Typed schemas for note kinds: frontmatter validation, autocomplete, and autofix.",
+    "repo": "Aguila1989/obsidian-note-schemas"
   }
 ]
